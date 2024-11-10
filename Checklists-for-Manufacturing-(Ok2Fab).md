@@ -1,5 +1,5 @@
 ## Injection Molding
-Draft Analysis//
+Draft Analysis\
 Even thickness
 Mold flow
 CMF - surface finish designation
