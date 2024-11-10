@@ -1,11 +1,11 @@
-## Injection Molding
-Draft Analysis
-Even thickness
-Mold flow
-CMF - surface finish designation
-Parting lines
-Undercuts
-Radii 
+## Injection Molding/
+Draft Analysis/
+Even thickness/
+Mold flow/
+CMF - surface finish designation/
+Parting lines/
+Undercuts/
+Radii/
 
 
 ## Flexible Printed Circuit
