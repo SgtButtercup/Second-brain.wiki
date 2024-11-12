@@ -5,7 +5,7 @@ Mold flow\
 CMF - surface finish designation\
 Parting lines\
 Undercuts\
-Radii\
+Radii
 
 
 ## Flexible Printed Circuit
